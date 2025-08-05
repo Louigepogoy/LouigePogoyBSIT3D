@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #f0f0f0;
+  }
+  
+  .profile-picture img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    margin-top: 20px;
+  }
+  
+  .about-me, .skills, .redirect-button {
+    margin: 20px;
+    padding: 10px;
+    background-color: white;
+    border-radius: 10px;
+    display: inline-block;
+    width: 300px;
+  }
+  
+  .redirect-button a {
+    padding: 10px 20px;
+    text-decoration: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+  }
+  
+  footer {
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #222;
+    color: white;
+  }
